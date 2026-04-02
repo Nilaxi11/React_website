@@ -148,7 +148,7 @@ function Carlisting() {
                             {/* AD BOX */}
                             <div className="mt-4 text-center">
 
-                                <img src="https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/banner.40ed683769e913ecf4d1.webp" className="img-fluid mt-2" />
+                                <img src="https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/banner.40ed683769e913ecf4d1.webp" className="img-fluid mt-2" alt="banner"/>
                             </div>
                         </Col>
 
@@ -181,7 +181,7 @@ function Carlisting() {
                                 <Col md={4}>
                                     <div className="car-card bg-white text-center p-3">
                                         <div className="car-img">
-                                            <Link to="/car-details/1"><img src={car1} style={{ width: '256px' }} /></Link>
+                                            <Link to="/car-details/1"><img src={car1} style={{ width: '256px' }} alt="car img"/></Link>
 
                                         </div>
 
@@ -199,7 +199,7 @@ function Carlisting() {
                                 <Col md={4}>
                                     <div className="car-card bg-white text-center p-3">
                                         <div className="car-img">
-                                            <Link to="/car-details/2"><img src={car2} style={{ width: '256px' }} /></Link>
+                                            <Link to="/car-details/2"><img src={car2} style={{ width: '256px' }} alt="car details"/></Link>
                                         </div>
 
                                         <div className="stars py-2"><FaStar /> <FaStar /> <FaStar /> <FaStar /> <FaRegStar /></div>
@@ -216,7 +216,7 @@ function Carlisting() {
                                 <Col md={4}>
                                     <div className="car-card bg-white text-center p-3">
                                         <div className="car-img">
-                                            <Link to="/car-details/3"><img src={car3} style={{ width: '256px' }} /></Link>
+                                            <Link to="/car-details/3"><img src={car3} style={{ width: '256px' }} alt="car details"/></Link>
                                         </div>
 
                                         <div className="stars py-2"><FaStar /> <FaStar /> <FaStar /> <FaStar /> <FaRegStar /></div>
@@ -233,7 +233,7 @@ function Carlisting() {
                                 <Col md={4}>
                                     <div className="car-card bg-white text-center p-3">
                                         <div className="car-img">
-                                            <Link to="/car-details/4"><img src={car4} style={{ width: '256px' }} /></Link>
+                                            <Link to="/car-details/4"><img src={car4} style={{ width: '256px' }} alt="car details"/></Link>
                                         </div>
 
                                         <div className="stars py-2"><FaStar /> <FaStar /> <FaStar /> <FaStar /> <FaRegStar /></div>
@@ -250,7 +250,7 @@ function Carlisting() {
                                 <Col md={4}>
                                     <div className="car-card bg-white text-center p-3">
                                         <div className="car-img">
-                                            <Link to="/car-details/5"><img src={car5} style={{ width: '256px' }} /></Link>
+                                            <Link to="/car-details/5"><img src={car5} style={{ width: '256px' }} alt="car details"/></Link>
                                         </div>
 
                                         <div className="stars py-2"><FaStar /> <FaStar /> <FaStar /> <FaStar /> <FaRegStar /></div>
@@ -267,7 +267,7 @@ function Carlisting() {
                                 <Col md={4}>
                                     <div className="car-card bg-white text-center p-3">
                                         <div className="car-img">
-                                            <Link to="/car-details/6"><img src={car6} style={{ width: '256px' }} /></Link>
+                                            <Link to="/car-details/6"><img src={car6} style={{ width: '256px' }} alt="car details"/></Link>
                                         </div>
 
                                         <div className="stars py-2"><FaStar /> <FaStar /> <FaStar /> <FaStar /> <FaRegStar /></div>
