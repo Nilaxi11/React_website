@@ -186,7 +186,7 @@ function Hero() {
                     {/* LEFT IMAGE */}
                     <Col lg={6}>
                         <Card className="border-0 shadow-sm">
-                            <Card.Img src={carImg} className="position-relative" />
+                            <Card.Img src={carImg} className="position-relative" alt="car-img"/>
 
                             {/* Overlay Text */}
                             <Card.ImgOverlay className="d-flex align-items-end">
@@ -249,7 +249,7 @@ function Hero() {
 
                                 {/* IMAGE */}
                                 <div className="position-relative overflow-hidden">
-                                    <Card.Img src={car.img} className="car-img" />
+                                    <Card.Img src={car.img} className="car-img" alt="carimg"/>
 
                                     {/* PRICE */}
                                     <Badge bg="danger" className="position-absolute top-0 start-0 m-2">
@@ -302,7 +302,7 @@ function Hero() {
                         <Card className="border-0 shadow-sm h-100 blog-card">
 
                             <div className="position-relative overflow-hidden">
-                                <Card.Img src={blog1} className="blog-img" />
+                                <Card.Img src={blog1} className="blog-img" alt="blogimg"/>
 
                                 <Badge bg="danger" className="position-absolute top-0 start-0 m-3">
                                     Aug 10, 2023
@@ -335,7 +335,7 @@ function Hero() {
 
                                             {/* IMAGE */}
                                             <Col xs={4}>
-                                                <Card.Img src={img} className="small-blog-img" style={{ height: '150px' }} />
+                                                <Card.Img src={img} className="small-blog-img" style={{ height: '150px' }} alt="blog"/>
                                             </Col>
 
                                             {/* TEXT */}

@@ -20,7 +20,7 @@ function Service() {
             <Container fluid className="p-0 position-relative">
                 <img
                     src={pageImg}
-                    alt=""
+                    alt="page-img"
                     className="w-100"
                     style={{ height: "350px", objectFit: "cover", filter: "brightness(40%)" }}
                 />
@@ -50,7 +50,7 @@ function Service() {
 
                             <div className="bg-danger text-white py-2 mb-3">Compare Cars</div>
 
-                            <img src={c1} className="w-100" />
+                            <img src={c1} className="w-100" alt='c1'/>
                         </div>
                     </Col>
 
@@ -64,7 +64,7 @@ function Service() {
 
                             <div className="bg-danger text-white py-2 mb-3">Financial Calculator</div>
 
-                            <img src={c2} className="w-100" />
+                            <img src={c2} className="w-100" alt='c2'/>
                         </div>
                     </Col>
 
@@ -78,7 +78,7 @@ function Service() {
 
                             <div className="bg-danger text-white py-2 mb-3">Car Dealer</div>
 
-                            <img src={c3} className="w-100" />
+                            <img src={c3} className="w-100" alt='c3'/>
                         </div>
                     </Col>
 
@@ -179,7 +179,7 @@ function Service() {
 
                         {/* Right */}
                         <Col md={6} className="text-center">
-                            <img src={app} className="img-fluid" style={{ maxHeight: "400px" }} />
+                            <img src={app} alt='mobileapp' className="img-fluid" style={{ maxHeight: "400px" }} />
                         </Col>
 
                     </Row>
@@ -194,41 +194,41 @@ function Service() {
 
                     <Col xs={6} md={2}>
                         <div className="border p-2">
-                            <img src={carlogo1} fluid style={{ maxHeight: "60px", objectFit: "contain" }} />
+                            <img src={carlogo1} fluid style={{ maxHeight: "60px", objectFit: "contain" }} alt="carlogo"/>
                         </div>
                     </Col>
 
                     {/* 2 */}
                     <Col xs={6} md={2}>
                         <div className="border p-2">
-                            <img src={carlogo2} fluid style={{ maxHeight: "60px", objectFit: "contain" }} />
+                            <img src={carlogo2} fluid style={{ maxHeight: "60px", objectFit: "contain" }} alt="carlogo"/>
                         </div>
                     </Col>
                     {/* 3 */}
                     <Col xs={6} md={2}>
                         <div className="border p-2">
-                            <img src={carlogo3} fluid style={{ maxHeight: "60px", objectFit: "contain" }} />
+                            <img src={carlogo3} fluid style={{ maxHeight: "60px", objectFit: "contain" }} alt="carlogo"/>
                         </div>
                     </Col>
 
                     {/* 4 */}
                     <Col xs={6} md={2}>
                         <div className="border p-2">
-                            <img src={carlogo4} fluid style={{ maxHeight: "60px", objectFit: "contain" }} />
+                            <img src={carlogo4} fluid style={{ maxHeight: "60px", objectFit: "contain" }} alt="carlogo"/>
                         </div>
                     </Col>
 
                     {/* 5 */}
                     <Col xs={6} md={2}>
                         <div className="border p-2">
-                            <img src={carlogo5} fluid style={{ maxHeight: "60px", objectFit: "contain" }} />
+                            <img src={carlogo5} fluid style={{ maxHeight: "60px", objectFit: "contain" }} alt="carlogo"/>
                         </div>
                     </Col>
 
                     {/* 6 */}
                     <Col xs={6} md={2}>
                         <div className="border p-2">
-                            <img src={carlogo6} fluid style={{ maxHeight: "60px", objectFit: "contain" }} />
+                            <img src={carlogo6} fluid style={{ maxHeight: "60px", objectFit: "contain" }} alt="carlogo"/>
                         </div>
                     </Col>
 

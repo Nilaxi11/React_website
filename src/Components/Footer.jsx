@@ -17,7 +17,7 @@ function Footer() {
 
                     {/* ABOUT */}
                     <Col lg={3} md={6}>
-                        <h5 className="fw-bold mb-3"><img src={lightlogo} alt="" style={{ width: '200px' }} /></h5>
+                        <h5 className="fw-bold mb-3"><img src={lightlogo} alt="logo" style={{ width: '200px' }} /></h5>
                         <p className="text-light">
                             We provide everything you need to build an amazing dealership.
                         </p>
@@ -46,7 +46,7 @@ function Footer() {
 
                         {/* POST 1 */}
                         <div className="d-flex mb-3 align-items-center">
-                            <img src={blog2} alt="" width="70" className="me-3" />
+                            <img src={blog2} alt="blog feature" width="70" className="me-3" />
 
                             <div>
                                 <p className="mb-1 small text-white">
@@ -58,7 +58,7 @@ function Footer() {
 
                         {/* POST 2 */}
                         <div className="d-flex mb-3 align-items-center">
-                            <img src={blog3} alt="" width="70" className="me-3" />
+                            <img src={blog3} alt="blog sales" width="70" className="me-3" />
 
                             <div>
                                 <p className="mb-1 small ">
@@ -70,7 +70,7 @@ function Footer() {
 
                         {/* POST 3 */}
                         <div className="d-flex align-items-center">
-                            <img src={blog4} alt="" width="70" className="me-3" />
+                            <img src={blog4} alt="blog feature" width="70" className="me-3" />
 
                             <div>
                                 <p className="mb-1 small text-white">

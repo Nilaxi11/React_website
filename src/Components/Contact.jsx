@@ -40,7 +40,7 @@ function Contact() {
             <Container fluid className="p-0 position-relative">
                 <img
                     src={pageImg}
-                    alt=""
+                    alt="page img"
                     className="w-100"
                     style={{ height: "350px", objectFit: "cover", filter: "brightness(40%)" }}
                 />

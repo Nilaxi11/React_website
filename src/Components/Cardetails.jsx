@@ -41,15 +41,15 @@ function Cardetails() {
 
           {/* MAIN IMAGE */}
           <div className="main-img mb-3">
-            <img src={mainImg} />
+            <img src={mainImg} alt="car mainimg"/>
           </div>
 
           {/* THUMBNAILS */}
           <Row className="g-2 mb-4">
-            <Col xs={3}><img src={car.img1} className="thumb-img" onClick={() => setMainImg(car.img1)} /></Col>
-            <Col xs={3}><img src={car.img2} className="thumb-img" onClick={() => setMainImg(car.img2)} /></Col>
-            <Col xs={3}><img src={car.img3} className="thumb-img" onClick={() => setMainImg(car.img3)} /></Col>
-            <Col xs={3}><img src={car.img4} className="thumb-img" onClick={() => setMainImg(car.img4)} /></Col>
+            <Col xs={3}><img src={car.img1} alt="car img main" className="thumb-img" onClick={() => setMainImg(car.img1)} /></Col>
+            <Col xs={3}><img src={car.img2} alt="car img main" className="thumb-img" onClick={() => setMainImg(car.img2)} /></Col>
+            <Col xs={3}><img src={car.img3} alt="car img main" className="thumb-img" onClick={() => setMainImg(car.img3)} /></Col>
+            <Col xs={3}><img src={car.img4} alt="car img main" className="thumb-img" onClick={() => setMainImg(car.img4)} /></Col>
           </Row>
 
           {/* TABS SECTION */}

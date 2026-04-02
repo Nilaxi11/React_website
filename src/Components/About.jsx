@@ -39,7 +39,7 @@ function About() {
           {/* LEFT IMAGE */}
           <Col lg={6}>
             <Card className="border-0 shadow-sm">
-              <Card.Img src={carImg} className="position-relative" />
+              <Card.Img src={carImg} className="position-relative" alt=""/>
 
               {/* Overlay Text */}
               <Card.ImgOverlay className="d-flex align-items-end">
@@ -91,37 +91,37 @@ function About() {
 
           <Col xs={6} sm={4} md={3} lg={2}>
             <div className="border p-2 bg-light h-100 d-flex align-items-center justify-content-center">
-              <img src={carlogo1} fluid style={{ maxHeight: "60px", objectFit: "contain" }} />
+              <img src={carlogo1} fluid style={{ maxHeight: "60px", objectFit: "contain" }} alt=""/>
             </div>
           </Col>
 
           <Col xs={6} sm={4} md={3} lg={2}>
             <div className="border p-2 bg-light h-100 d-flex align-items-center justify-content-center">
-              <img src={carlogo2} fluid style={{ maxHeight: "60px", objectFit: "contain" }} />
+              <img src={carlogo2} fluid style={{ maxHeight: "60px", objectFit: "contain" }} alt=""/>
             </div>
           </Col>
 
           <Col xs={6} sm={4} md={3} lg={2}>
             <div className="border p-2 bg-light h-100 d-flex align-items-center justify-content-center">
-              <img src={carlogo3} fluid style={{ maxHeight: "60px", objectFit: "contain" }} />
+              <img src={carlogo3} fluid style={{ maxHeight: "60px", objectFit: "contain" }} alt=""/>
             </div>
           </Col>
 
           <Col xs={6} sm={4} md={3} lg={2}>
             <div className="border p-2 bg-light h-100 d-flex align-items-center justify-content-center">
-              <img src={carlogo4} fluid style={{ maxHeight: "60px", objectFit: "contain" }} />
+              <img src={carlogo4} fluid style={{ maxHeight: "60px", objectFit: "contain" }} alt=""/>
             </div>
           </Col>
 
           <Col xs={6} sm={4} md={3} lg={2}>
             <div className="border p-2 bg-light h-100 d-flex align-items-center justify-content-center">
-              <img src={carlogo5} fluid style={{ maxHeight: "60px", objectFit: "contain" }} />
+              <img src={carlogo5} fluid style={{ maxHeight: "60px", objectFit: "contain" }} alt=""/>
             </div>
           </Col>
 
           <Col xs={6} sm={4} md={3} lg={2}>
             <div className="border p-2 bg-light h-100 d-flex align-items-center justify-content-center">
-              <img src={carlogo6} fluid style={{ maxHeight: "60px", objectFit: "contain" }} />
+              <img src={carlogo6} fluid style={{ maxHeight: "60px", objectFit: "contain" }} alt=""/>
             </div>
           </Col>
 
@@ -186,7 +186,7 @@ function About() {
 
               {/* Top Car Image */}
               <div className="position-relative">
-                <Card.Img src={carImg} style={{ height: "200px", objectFit: "cover" }} />
+                <Card.Img src={carImg} style={{ height: "200px", objectFit: "cover" }} alt=""/>
 
                 {/* Profile Image */}
                 <img
@@ -215,7 +215,7 @@ function About() {
             <Card className="border-0 shadow-sm h-100 text-center">
 
               <div className="position-relative">
-                <Card.Img src={carImg} style={{ height: "200px", objectFit: "cover" }} />
+                <Card.Img src={carImg} style={{ height: "200px", objectFit: "cover" }} alt=""/>
 
                 <img
                   src={profile2}
@@ -243,7 +243,7 @@ function About() {
             <Card className="border-0 shadow-sm h-100 text-center">
 
               <div className="position-relative">
-                <Card.Img src={carImg} style={{ height: "200px", objectFit: "cover" }} />
+                <Card.Img src={carImg} style={{ height: "200px", objectFit: "cover" }} alt=""/>
 
                 <img
                   src={profile3}

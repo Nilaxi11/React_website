@@ -23,7 +23,7 @@ function Blog() {
       <Container fluid className="p-0 position-relative">
         <img
           src={pageImg}
-          alt=""
+          alt="Blog page banner"
           className="w-100"
           style={{ height: "350px", objectFit: "cover", filter: "brightness(40%)" }}
         />
@@ -44,7 +44,7 @@ function Blog() {
 
               {/* IMAGE SECTION */}
               <div className="blog-img-wrapper">
-                <img src={blog1} alt="" />
+                <img src={blog1} alt="Car blog post" />
               </div>
 
               {/* AUTHOR STRIP */}
@@ -54,7 +54,7 @@ function Blog() {
               <Card.Body className="text-center border">
                 <div className="author-strip">
                   <div className="d-flex align-items-center">
-                    <img src={profile} alt="" />
+                    <img src={profile} alt="profile" />
                     <span>John Doe</span>
                   </div>
 
@@ -82,7 +82,7 @@ function Blog() {
 
               {/* IMAGE SECTION */}
               <div className="blog-img-wrapper">
-                <img src={blog2} alt="" />
+                <img src={blog2} alt="Car blog post" />
               </div>
 
 
@@ -90,7 +90,7 @@ function Blog() {
               <Card.Body className="text-center border">
                 <div className="author-strip">
                   <div className="d-flex align-items-center">
-                    <img src={profile2} alt="" />
+                    <img src={profile2} alt="profile2" />
                     <span>Paul Flavius</span>
                   </div>
 
@@ -118,7 +118,7 @@ function Blog() {
 
               {/* IMAGE SECTION */}
               <div className="blog-img-wrapper">
-                <img src={blog3} alt="" />
+                <img src={blog3} alt="Car blog post" />
               </div>
 
               {/* AUTHOR STRIP */}
@@ -128,7 +128,7 @@ function Blog() {
               <Card.Body className="text-center border">
                 <div className="author-strip">
                   <div className="d-flex align-items-center">
-                    <img src={profile3} alt="" />
+                    <img src={profile3} alt="profile3" />
                     <span>Sara Lisbon</span>
                   </div>
 
@@ -156,7 +156,7 @@ function Blog() {
 
               {/* IMAGE SECTION */}
               <div className="blog-img-wrapper">
-                <img src={blog4} alt="" />
+                <img src={blog4} alt="Car blog post" />
               </div>
 
               {/* AUTHOR STRIP */}
@@ -166,7 +166,7 @@ function Blog() {
               <Card.Body className="text-center border">
                 <div className="author-strip">
                   <div className="d-flex align-items-center">
-                    <img src={profile} alt="" />
+                    <img src={profile} alt="profile4" />
                     <span>John Doe</span>
                   </div>
 
@@ -193,7 +193,7 @@ function Blog() {
 
               {/* IMAGE SECTION */}
               <div className="blog-img-wrapper">
-                <img src={blog5} alt="" />
+                <img src={blog5} alt="Car blog post" />
               </div>
 
               {/* AUTHOR STRIP */}
@@ -203,7 +203,7 @@ function Blog() {
               <Card.Body className="text-center border">
                 <div className="author-strip">
                   <div className="d-flex align-items-center">
-                    <img src={profile} alt="" />
+                    <img src={profile} alt="profile5" />
                     <span>John Doe</span>
                   </div>
 
@@ -230,7 +230,7 @@ function Blog() {
 
               {/* IMAGE SECTION */}
               <div className="blog-img-wrapper">
-                <img src={blog6} alt="" />
+                <img src={blog6} alt="Car blog post" />
               </div>
 
               {/* AUTHOR STRIP */}
@@ -240,7 +240,7 @@ function Blog() {
               <Card.Body className="text-center border">
                 <div className="author-strip">
                   <div className="d-flex align-items-center">
-                    <img src={profile} alt="" />
+                    <img src={profile} alt="profile6" />
                     <span>John Doe</span>
                   </div>
 
@@ -267,7 +267,7 @@ function Blog() {
 
               {/* IMAGE SECTION */}
               <div className="blog-img-wrapper">
-                <img src={blog7} alt="" />
+                <img src={blog7} alt="Car blog post" />
               </div>
 
               {/* AUTHOR STRIP */}
@@ -277,7 +277,7 @@ function Blog() {
               <Card.Body className="text-center border">
                 <div className="author-strip">
                   <div className="d-flex align-items-center">
-                    <img src={profile} alt="" />
+                    <img src={profile} alt="profile" />
                     <span>John Doe</span>
                   </div>
 
@@ -304,7 +304,7 @@ function Blog() {
 
               {/* IMAGE SECTION */}
               <div className="blog-img-wrapper">
-                <img src={blog8} alt="" />
+                <img src={blog8} alt="Car blog post" />
               </div>
 
               {/* AUTHOR STRIP */}
@@ -314,7 +314,7 @@ function Blog() {
               <Card.Body className="text-center border">
                 <div className="author-strip">
                   <div className="d-flex align-items-center">
-                    <img src={profile} alt="" />
+                    <img src={profile} alt="profile" />
                     <span>John Doe</span>
                   </div>
 
@@ -341,7 +341,7 @@ function Blog() {
 
               {/* IMAGE SECTION */}
               <div className="blog-img-wrapper">
-                <img src={blog9} alt="" />
+                <img src={blog9} alt="Car blog post" />
               </div>
 
               {/* AUTHOR STRIP */}
@@ -351,7 +351,7 @@ function Blog() {
               <Card.Body className="text-center border">
                 <div className="author-strip">
                   <div className="d-flex align-items-center">
-                    <img src={profile} alt="" />
+                    <img src={profile} alt="profile" />
                     <span>John Doe</span>
                   </div>
 
