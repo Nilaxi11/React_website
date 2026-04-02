@@ -16,15 +16,15 @@ function Cardetails() {
   let car;
 
   // SIMPLE DATA
-  if (id == 1) {
+  if (id === 1) {
     car = { name: "Audi R8", price: "$35,568", main: car1, img1: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/01.362ec43199bf46291b70.webp", img2: "	https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/02.9281aae23eed67c751c8.webp", img3: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/03.0f9f8a6c5a8cd19e760e.webp", img4: "	https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/04.dd85a073e84591fe50ba.webp" };
-  } else if (id == 2) {
+  } else if (id === 2) {
     car = { name: "BMW M6", price: "$60,000", main: car2, img1: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/01.362ec43199bf46291b70.webp", img2: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/02.9281aae23eed67c751c8.webp", img3: "	https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/03.0f9f8a6c5a8cd19e760e.webp", img4: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/04.dd85a073e84591fe50ba.webp" };
-  } else if (id == 3) {
+  } else if (id === 3) {
     car = { name: "Ford F-150", price: "$32,000", main: car3, img1: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/01.c3efe61ea981f0d442ed.webp", img2: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/02.e6e724f053d25922a5c6.webp", img3: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/03.e8f4e49107da9db93a72.webp", img4: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/04.4ddb317761bb06d50ad5.webp" };
-  } else if (id == 4) {
+  } else if (id === 4) {
     car = { name: "Audi Q3", price: "$28,000", main: car4, img1: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/01.29ad0c6302074f80d535.webp", img2: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/02.8a56760617a054d5ab28.webp", img3: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/03.02669632460e4a97f50b.webp", img4: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/04.dc9db0f510fb07002abe.webp" };
-  } else if (id == 5) {
+  } else if (id === 5) {
     car = { name: "Bentley Bentayga", price: "$85,000", main: car5, img1: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/01.03288e2c19cb4c0a6346.webp", img2: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/02.9cbe23d631f70e9b8471.webp", img3: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/03.59400d7a931a4990cfb7.webp", img4: "	https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/04.cb64e28d06f3be105ff7.webp" };
   } else {
     car = { name: "Acura RSX", price: "$30,000", main: car6, img1: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/01.36e4f186ba4e75f4acd7.webp", img2: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/02.c3580348c092633b4a17.webp", img3: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/03.5da487a9aca1be578eae.webp", img4: "https://themes.potenzaglobalsolutions.com/react/car-dealer/static/media/04.70a3ed698e54063b34ae.webp" };
