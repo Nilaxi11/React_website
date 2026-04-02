@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col, Card } from "react-bootstrap";
-import { FaRegComments, FaShareAlt } from "react-icons/fa";
+import { FaRegComments } from "react-icons/fa";
 
 import blog1 from "../assets/img/blog1.jpg";
 import blog2 from "../assets/img/blog2.jpg";
